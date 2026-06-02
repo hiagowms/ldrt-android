@@ -168,7 +168,7 @@ Aplicativo desenvolvido por **Hiago Wállacy Marques Silva** (Médico — CEREST
 
 ## Licença 📄
 
-MIT — uso, modificação e distribuição livres, com atribuição.
+[MIT](./LICENSE) — uso, modificação e distribuição livres, com atribuição.
 
 ## Suporte 💬
 
